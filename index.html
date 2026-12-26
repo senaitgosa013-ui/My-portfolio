@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0B1020" />
+
+  <!-- SEO -->
+  <title>Senait Gosa — Frontend Developer &amp; UI/UX Enthusiast</title>
+  <meta name="description" content="Portfolio of Alex Morgan, a Frontend Developer from Ethiopia. I build beautiful, responsive, and interactive digital experiences." />
+  <meta name="author" content="Alex Morgan" />
+  <meta name="keywords" content="Alex Morgan, Frontend Developer, Portfolio, HTML, CSS, JavaScript, UI/UX, Ethiopia" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Alex Morgan — Frontend Developer" />
+  <meta property="og:description" content="I build beautiful, responsive, and interactive digital experiences." />
+  <meta property="og:image" content="images/profile.jpg" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Alex Morgan — Frontend Developer" />
+  <meta name="twitter:description" content="I build beautiful, responsive, and interactive digital experiences." />
+
+  <!-- Favicon (inline SVG) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='80' font-size='90' fill='%23F5C451'>✦</text></svg>" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ============ NIGHT SKY BACKGROUND ============ -->
+  <div class="sky" aria-hidden="true">
+    <div class="aurora aurora-1"></div>
+    <div class="aurora aurora-2"></div>
+    <div class="aurora aurora-3"></div>
+    <div class="moon"></div>
+    <canvas id="starCanvas"></canvas>
+    <div class="particles" id="particles"></div>
+  </div>
+
+  <!-- ============ HEADER / NAVIGATION ============ -->
+  <header class="site-header" id="siteHeader">
+    <nav class="nav" aria-label="Primary navigation">
+      <a href="#home" class="nav-brand" aria-label="Alex Morgan — home">
+        Alex<span>.</span>Morgan
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home"     class="nav-link">Home</a></li>
+        <li><a href="#about"    class="nav-link">About</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact"  class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Switch theme" aria-pressed="false">☀️</button>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="home">
+    <div class="container hero-inner">
+      <span class="eyebrow">Hello, I'm</span>
+
+      <h1>Senait<span class="grad">Gosa</span></h1>
+
+      <div class="typed-wrap">
+        <span id="typed" data-words="Frontend Developer, UI/UX Enthusiast, Creative Coder"></span><span class="typed-cursor" aria-hidden="true"></span>
+      </div>
+
+      <p class="lead">
+        I build beautiful, responsive, and interactive digital experiences.
+        Turning ideas into beautiful digital experiences.
+      </p>
+
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#" class="btn btn-ghost" download>Download CV</a>
+      </div>
+    </div>
+
+    <div class="scroll-hint" aria-hidden="true"></div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section" id="about">
+    <div class="container">
+
+      <div class="section-head reveal">
+        <span class="eyebrow">About Me</span>
+        <h2>Turning ideas into beautiful digital experiences</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="img-col reveal">
+          <div class="float">
+            <div class="img-frame square">
+              <img src="images/about.jpg" alt="Portrait of Alex Morgan" loading="lazy" />
+            </div>
+          </div>
+        </div>
+
+        <div class="reveal">
+          <h3>Frontend Developer &amp; UI/UX Enthusiast</h3>
+
+          <p>
+            I am a passionate developer who enjoys transforming creative ideas
+            into modern digital experiences.
+          </p>
+
+          <p>
+            Based in <strong>Ethiopia</strong>, I focus on building accessible,
+            fast, and delightful interfaces using modern web technologies.
+          </p>
+
+          <ul class="about-list">
+            <li><strong>HTML5</strong> — semantic, accessible markup</li>
+            <li><strong>CSS3</strong> — responsive layouts &amp; animation</li>
+            <li><strong>JavaScript</strong> — clean, vanilla interactions</li>
+            <li><strong>Responsive Design</strong> — mobile-first approach</li>
+            <li><strong>UI/UX</strong> — thoughtful, human-centered design</li>
+          </ul>
+
+          <p style="margin-top:1.2rem;">
+            <strong>Experience:</strong> Beginner / Student<br />
+            <strong>Location:</strong> Ethiopia
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section class="section" id="projects">
+    <div class="container">
+
+      <div class="section-head reveal">
+        <span class="eyebrow">Portfolio</span>
+        <h2>Featured Projects</h2>
+        <p>A selection of projects I've built with care and curiosity.</p>
+      </div>
+
+      <div class="cards">
+        <article class="card reveal">
+          <div class="img-frame">
+            <img src="images/project1.jpg" alt="Personal Portfolio Website project preview" loading="lazy" />
+          </div>
+          <div class="card-body">
+            <h3>Personal Portfolio Website</h3>
+            <p>A responsive personal portfolio built with HTML, CSS, and JavaScript.</p>
+            <div class="card-tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+            <div style="display:flex; gap:1.1rem; flex-wrap:wrap; margin-top:auto;">
+              <a href="#" class="card-link" target="_blank" rel="noopener">Live Demo</a>
+              <a href="#" class="card-link" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="img-frame">
+            <img src="images/project2.jpg" alt="Responsive Landing Page project preview" loading="lazy" />
+          </div>
+          <div class="card-body">
+            <h3>Responsive Landing Page</h3>
+            <p>A modern responsive landing page with interactive UI.</p>
+            <div class="card-tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">Responsive</span>
+            </div>
+            <div style="display:flex; gap:1.1rem; flex-wrap:wrap; margin-top:auto;">
+              <a href="#" class="card-link" target="_blank" rel="noopener">Live Demo</a>
+              <a href="#" class="card-link" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="img-frame">
+            <img src="images/project3.jpg" alt="JavaScript Interactive App project preview" loading="lazy" />
+          </div>
+          <div class="card-body">
+            <h3>JavaScript Interactive App</h3>
+            <p>A small interactive application developed using Vanilla JavaScript.</p>
+            <div class="card-tags">
+              <span class="tag">JavaScript</span>
+              <span class="tag">DOM</span>
+              <span class="tag">UX</span>
+            </div>
+            <div style="display:flex; gap:1.1rem; flex-wrap:wrap; margin-top:auto;">
+              <a href="#" class="card-link" target="_blank" rel="noopener">Live Demo</a>
+              <a href="#" class="card-link" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section" id="contact">
+    <div class="container">
+
+      <div class="section-head reveal">
+        <span class="eyebrow">Contact</span>
+        <h2>Let's work together</h2>
+        <p>Have a project in mind, or just want to say hi? Send a message.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="reveal">
+          <h3>Get in touch</h3>
+
+          <p>
+            I'm always open to discussing new projects, creative ideas,
+            or opportunities to be part of your vision.
+          </p>
+
+          <p>
+            <strong>Email:</strong>
+            <a href="mailto:alex@example.com" style="color: var(--accent-light);">alex@example.com</a>
+          </p>
+          <p>
+            <strong>Phone:</strong>
+            <a href="tel:+251900000000" style="color: var(--accent-light);">+251 900 000 000</a>
+          </p>
+          <p><strong>Location:</strong> Ethiopia</p>
+
+          <div class="social-links" style="justify-content:flex-start; margin-top:1.5rem;">
+            <a href="https://github.com/"    target="_blank" rel="noopener">GitHub</a>
+            <a href="https://linkedin.com/"  target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://t.me/"          target="_blank" rel="noopener">Telegram</a>
+            <a href="https://facebook.com/"  target="_blank" rel="noopener">Facebook</a>
+            <a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a>
+          </div>
+        </div>
+
+        <form class="form-card reveal" id="contactForm" novalidate>
+          <div class="field">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required autocomplete="name" />
+            <span class="field-error" id="nameError" aria-live="polite"></span>
+          </div>
+
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required autocomplete="email" />
+            <span class="field-error" id="emailError" aria-live="polite"></span>
+          </div>
+
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Tell me about your project…" required></textarea>
+            <span class="field-error" id="messageError" aria-live="polite"></span>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width:100%;">Send Message</button>
+
+          <p class="form-msg" id="formMessage" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Alex Morgan. All rights reserved.</p>
+      <p>Turning ideas into beautiful digital experiences.</p>
+
+      <div class="social-links">
+        <a href="https://github.com/"    target="_blank" rel="noopener">GitHub</a>
+        <a href="https://linkedin.com/"  target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://t.me/"          target="_blank" rel="noopener">Telegram</a>
+        <a href="https://facebook.com/"  target="_blank" rel="noopener">Facebook</a>
+        <a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ FLOATING UI ============ -->
+  <button id="backToTop" aria-label="Back to top">↑</button>
+
+  <!-- Custom cursor (desktop only) -->
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+
+  <!-- Script -->
+  <script src="JavaScript.js"></script>
+</body>
+</html><!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+</head>
+
+<body>
+  
+</body>
+
+</html>
